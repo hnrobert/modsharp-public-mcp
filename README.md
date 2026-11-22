@@ -165,16 +165,16 @@ Then use `"command": "node", "args": ["/path/to/modsharp-public-mcp/dist/index.j
 - `modsharp://schema/games` - Valve engine schema index across CS2/Dota2/Deadlock (JSON)
 - `modsharp://rosetta/meta` - source2rosetta CS2 gamedata index: build, version, coverage counts (JSON)
 
-## Data Stats (as of 2026-11-15)
+## Data Stats (as of 2026-11-22)
 
 - **690** ModSharp API types with **8182** members
 - **691** CS2/Source2 engine schema classes across **7** categories with **0** network fields
-- **30426** Valve engine schema classes (CS2/Dota2/Deadlock) with **102484** fields + **2456** enums (full memory layout from ValveResourceFormat)
+- **30798** Valve engine schema classes (CS2/Dota2/Deadlock) with **103402** fields + **2466** enums (full memory layout from ValveResourceFormat)
 - **0** CS2 Hammer entity definitions with **0** properties, **0** inputs, **0** outputs
 - **47** English + **44** Chinese documentation articles
 - **34** code examples
 - **8244** CS2 function signatures + **1533** convars + **269** entity I/O offsets from source2rosetta (build 25218825, Linux)
-- **85235** search index tokens
+- **86005** search index tokens
 
 ## Development
 
